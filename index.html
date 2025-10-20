@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Rick & Morty Characters - Projeto</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="header">
+    <h1>Rick & Morty - Personagens</h1>
+    <p class="subtitle">Consumo de API com <code>fetch</code> — cards dinâmicos criados com JavaScript</p>
+    <div class="controls">
+      <input id="searchInput" type="text" placeholder="Buscar por nome..." />
+      <button id="loadMoreBtn">Carregar mais</button>
+    </div>
+  </header>
+
+  <main>
+    <section id="cards" class="cards"></section>
+    <div id="loading" class="loading">Carregando...</div>
+  </main>
+
+  <footer class="footer">
+    <small>Projeto acadêmico - Rick and Morty API (https://rickandmortyapi.com/)</small>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

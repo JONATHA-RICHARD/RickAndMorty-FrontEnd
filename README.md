@@ -1,5 +1,3 @@
-# RickAndMorty-FrontEnd
-Projeto desenvolvido para a disciplina de Web Development Front-End — UNIFECAF
 # Projeto Rick and Morty - Front-End
 
 Este projeto foi desenvolvido para a disciplina **Web Development Front-End** da faculdade **UNIFECAF**.
